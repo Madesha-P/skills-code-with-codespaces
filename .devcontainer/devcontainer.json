@@ -1,12 +1,11 @@
-"postCreateCommand": ".devcontainer/postCreate.sh"
-
-
 // For format details, see https://aka.ms/devcontainer.json. For config options, see the
 // README at: https://github.com/devcontainers/templates/tree/main/src/python
 {
 	"name": "Python 3",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/python:3-3.10-trixie"
+	"image": "mcr.microsoft.com/devcontainers/python:3-3.10-trixie",
+
+	"postCreateCommand": ".devcontainer/postCreate.sh"
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
